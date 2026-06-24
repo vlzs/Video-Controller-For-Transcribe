@@ -1,0 +1,7 @@
+{
+    "manifest_version": 3,
+    "version": "1.0",
+    "name": "Video Controller For Transcribe",
+    "description": "耳コピのために動画や音声の再生/停止/進む/戻るをショートカットキーから制御する",
+    "permissions": ["activeTab", "storage", "scripting"]
+}
